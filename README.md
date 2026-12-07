@@ -34,9 +34,10 @@ Final Results
 
 Project Files
 
+- "house_price_cleaning_practice_250_rows.csv" - original dataset
 - "main.py" – Python data cleaning code
 - "cleaned_real_estate.v.csv" – Cleaned dataset
-
+- 
 Learning Outcome
 
 Gained practical experience in data cleaning, preprocessing, handling missing values and data validation using Python.
